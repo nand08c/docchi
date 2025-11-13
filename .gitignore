@@ -1,0 +1,8 @@
+
+# ESP-IDF build specific files
+build/
+sdkconfig.old
+
+# Pychaches
+__pycache__/
+*.pyc
